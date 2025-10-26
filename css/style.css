@@ -1,0 +1,10 @@
+.inputs{
+    width: 45%;
+    padding: 5px;
+    background-color: white;
+    border-radius: 5px;
+    border: 0.5px grey  solid;
+}
+#searchInput{
+    margin-left: 10px;
+}

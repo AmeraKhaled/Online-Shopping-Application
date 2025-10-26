@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Small Amazon</title>
+    <!-- logo Image -->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <!-- link fontawesome  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- link bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- link the css file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar Header -->
+    <nav class="navbar navbar-expand-lg bg-body-secondary p-4">
+        <div class="container">
+            <a class="navbar-brand text-info fst-italic fw-bolder" href="index.html">Online Shopping</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse " id="navbarNav">
+                <ul class="navbar-nav ms-auto ">
+                    <li class="nav-item fs-5 ">
+                        <a class="nav-link text-info fw-bolder" aria-current="page" href="LoginPage.html">Login</a>
+                    </li>
+                    <li class="nav-item fs-5">
+                        <a class="nav-link text-info fw-bolder" href="signUpPage.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Home -->
+    <!-- Search Filters and search input  -->
+    <div class="container">
+        <div class="mt-4 ms-4">
+            <select id="myDropdown" name="selectedOption" class="inputs">
+                <option value="byName" class="fw-bolder">Search by Name</option>
+                <option value="byCategory" class="fw-bolder">Search by Category </option>
+            </select>
+            <input type="text" placeholder="Search" class="inputs" id="searchInput">
+        </div>
+    </div>
+    <hr class="text-secondary">
+    <!-- The Main Products -->
+    <div class="container text-center p-5">
+        <h2 class="text-secondary">No Products Available Now</h2>
+    </div>
+
+
+
+
+
+
+
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <script src="Js/script.js"></script>
+
+</body>
+
+</html>
